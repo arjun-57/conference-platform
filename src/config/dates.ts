@@ -16,7 +16,7 @@ export const conferenceWindow = {
   endISO: `2027-03-19T18:00:00${IST}`,
   totalDays: 2,
   display: "18–19 March 2027",
-  workshopDisplay: "15–16 March 2027",
+  workshopDisplay: "16–17 March 2027",
 } as const;
 
 /**
@@ -30,9 +30,9 @@ export const milestones: Milestone[] = [
   {
     id: "submissions-open",
     label: "Submissions open in",
-    title: "Start of Digest Submission",
+    title: "Digest Submission Opens",
     iso: `2026-11-01T00:00:00${IST}`,
-    display: "1 November 2026",
+    display: "01 November 2026",
   },
   {
     id: "submission-deadline",
@@ -77,19 +77,20 @@ export const milestones: Milestone[] = [
  * but deserve their own rows for readers.
  */
 export const deadlines: Deadline[] = [
-  { title: "Start of Digest Submission", display: "1 November 2026" },
+  { title: "Digest Submission Opens", display: "01 November 2026" },
   { title: "Digest Submission Deadline", display: "15 January 2027", emphasis: true },
-  { title: "Digest Acceptance Notification", display: "10 February 2027" },
-  { title: "Camera-Ready Paper Deadline", display: "20 February 2027", emphasis: true },
+  { title: "Acceptance Notification", display: "10 February 2027" },
+  { title: "Camera-Ready Submission Deadline", display: "20 February 2027", emphasis: true },
   { title: "Registration Fee Payment Deadline", display: "25 February 2027" },
-  { title: "Conference Dates", display: "18–19 March 2027", emphasis: true },
+  { title: "Pre-Conference Workshop", display: "16–17 March 2027" },
+  { title: "Main Conference", display: "18–19 March 2027", emphasis: true },
 ];
 
 /** Flat date strings for prose and headings. */
 export const dates = {
   conference: conferenceWindow.display,
   workshop: conferenceWindow.workshopDisplay,
-  submissionStart: "1 November 2026",
+  submissionStart: "01 November 2026",
   submissionDeadline: "15 January 2027",
   acceptanceNotification: "10 February 2027",
   cameraReady: "20 February 2027",

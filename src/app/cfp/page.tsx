@@ -191,9 +191,21 @@ export default function CallForPapersPage() {
       <section className="container pb-20 lg:pb-24">
         <div className="rounded-3xl bg-brand-dark p-8 text-white sm:p-10">
           <ShieldCheck className="size-9 text-brand-light" />
-          <h2 className="mt-5 text-2xl font-black">Publication Opportunities</h2>
-          <p className="mt-4 max-w-4xl leading-8 text-white/75">
-            {publication.summary}
+          <h2 className="mt-5 text-2xl font-black">{publication.headline}</h2>
+          <p className="mt-4 max-w-4xl leading-8 text-white/85">
+            <strong className="text-brand-light">Springer Proceedings:</strong>{" "}
+            {publication.proceedings} ({publication.proceedingsStatus}).
+          </p>
+          <p className="mt-3 max-w-4xl leading-8 text-white/75">
+            {publication.journalStatement}
+          </p>
+          <ul className="mt-3 list-disc space-y-1 pl-6 text-white/85">
+            {publication.journals.map((journal) => (
+              <li key={journal}>{journal}</li>
+            ))}
+          </ul>
+          <p className="mt-4 text-sm font-medium text-brand-light/90">
+            {publication.approvalStatement}
           </p>
         </div>
       </section>

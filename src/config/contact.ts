@@ -21,28 +21,31 @@ export const contact = {
   /** Conference coordinators — shown on the Program page and in the footer. */
   coordinators: [
     {
-      name: null,
-      role: "Conference Coordinator",
-      email: null,
-      phone: null,
+      name: "Dr. D. Selvabharathi",
+      role: "Conference Contact",
+      email: "aisgeconference@gmail.com",
+      phone: "8267891319",
     },
     {
-      name: null,
-      role: "Conference Coordinator",
-      email: null,
-      phone: null,
+      name: "Dr. V. Pradeep",
+      role: "Conference Contact",
+      email: "aisgeconference@gmail.com",
+      phone: "8220791798",
     },
   ] satisfies Person[],
 
   convener: {
     name: null,
-    role: "Convener, AISGE2027",
+    role: "Convener, AI-SGE 2027",
     email: null,
     phone: null,
   } satisfies Person,
 
+  website: "https://www.aisge2027.com/",
+  instagram: "https://www.instagram.com/aisgeconference",
+
   address: {
-    venue: "Mini Hall, Dr. T.P Ganesan Auditorium",
+    venue: "Mini Hall, Dr. T. P. Ganesan Auditorium, SRMIST",
     institution: "SRM Institute of Science and Technology",
     lines: [
       "R2FW+WM3, Intra College Rd, Potheri",

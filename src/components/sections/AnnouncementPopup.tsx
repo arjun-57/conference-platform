@@ -70,7 +70,7 @@ export function AnnouncementPopup() {
                 🏫 <strong>Venue:</strong> {conference.location}
               </p>
               <p>
-                🤝 <strong>Jointly organised with:</strong>{" "}
+                🤝 <strong>Jointly organised by:</strong>{" "}
                 {conference.organisedWith}
               </p>
               <p>

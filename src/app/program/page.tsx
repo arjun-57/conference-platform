@@ -70,9 +70,9 @@ export default function ProgramPage() {
         title="Conference Program"
         description={
           <div className="space-y-1 text-center">
-            <p className="text-xl font-bold text-white">18–19 March 2027</p>
+            <p className="text-xl font-bold text-white">{conferenceWindow.display}</p>
             <p className="text-base font-semibold text-brand-light">
-              Pre-Conference Workshop: 15–16 March 2027
+              Pre-Conference Workshop: {conferenceWindow.workshopDisplay}
             </p>
           </div>
         }
@@ -87,7 +87,7 @@ export default function ProgramPage() {
             </div>
             <div>
               <h2 className="text-2xl font-black text-brand-dark">
-                PRECONFERENCE WORKSHOP (15th–16th March 2027)
+                PRE-CONFERENCE WORKSHOP ({program.workshop.dates})
               </h2>
               <p className="mt-4 text-lg font-bold leading-relaxed text-brand-dark">
                 SPARC Sponsored International Workshop “AI-Enabled Power Electronics and Hydrogen–Battery Hybrid Electric Drives for Sustainable Mobility”

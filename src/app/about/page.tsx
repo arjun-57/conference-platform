@@ -74,33 +74,24 @@ export default function AboutPage() {
         />
         <div className="mt-8 space-y-6 text-lg leading-8 text-muted-foreground">
           <p>
-            The First International Conference on Artificial Intelligence and
-            Sustainable Green Energy Technologies for Future Electrification
-            aims to provide a distinguished international platform for
-            researchers, academicians, industry professionals, and innovators to
-            exchange knowledge, present cutting-edge research, and explore
-            emerging technological advancements in sustainable energy and future
-            electrification.
+            AI-SGE 2027 brings together researchers, academicians, and industry
+            professionals to advance AI-enabled sustainable energy, power
+            electronics, smart grids, electric mobility, and hydrogen
+            technologies.
           </p>
           <p>
-            The conference focuses on the integration of artificial intelligence
-            with renewable energy systems, power electronics, smart grids,
-            energy storage, electric mobility, hydrogen technologies, and
-            intelligent energy management. Through technical presentations,
-            expert interactions, and interdisciplinary discussions, AI-SGE 2027
-            seeks to foster innovation, encourage research collaborations, and
-            accelerate the development of intelligent, efficient, and
-            environmentally sustainable energy solutions.
+            Jointly organised by Department of Electrical and Electronics
+            Engineering and Department of Electronics and Instrumentation
+            Engineering, SRM Institute of Science and Technology -
+            Kattankulathur, Universiti Tenaga Nasional (UNITEN), Malaysia and
+            Universitas Ahmad Dahlan (UAD), Indonesia, the conference provides an
+            international platform for research collaboration, knowledge
+            exchange, and technological innovation.
           </p>
           <p>
-            Jointly organised by SRM Institute of Science and Technology, India;
-            Universiti Tenaga Nasional (UNITEN), Malaysia; and Universitas Ahmad
-            Dahlan (UAE), Indonesia, AI-SGE 2027 marks the beginning of a
-            proposed long-term international academic collaboration. The
-            conference is envisioned as a recurring event hosted by the three
-            partner universities on a rotational basis, strengthening global
-            research partnerships, facilitating knowledge exchange, and
-            advancing sustainable energy technologies for future generations.
+            The conference is envisioned as a recurring event, hosted by the
+            three partner universities on a rotational basis, fostering long-term
+            academic partnerships and advancing sustainable energy technologies.
           </p>
         </div>
       </section>

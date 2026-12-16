@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Calendar, LifeBuoy, Mail, MapPin, Phone } from "lucide-react";
+import { Calendar, ExternalLink, Globe, LifeBuoy, Mail, MapPin, Phone } from "lucide-react";
 import {
   conference,
   contact,
@@ -15,12 +15,13 @@ const namedContacts = [...contact.coordinators, contact.convener].filter(
 );
 
 const importantDates = [
-  ["Submission Opens", dates.submissionStart],
-  ["Submission Deadline", dates.submissionDeadline],
+  ["Digest Submission Opens", dates.submissionStart],
+  ["Digest Submission Deadline", dates.submissionDeadline],
   ["Acceptance Notification", dates.acceptanceNotification],
-  ["Camera-Ready", dates.cameraReady],
+  ["Camera-Ready Submission", dates.cameraReady],
   ["Reg. Fee Payment Deadline", dates.registrationFeeDeadline],
-  ["Conference", dates.conference],
+  ["Pre-Conference Workshop", dates.workshop],
+  ["Main Conference", dates.conference],
 ] as const;
 
 export function Footer() {
@@ -42,8 +43,10 @@ export function Footer() {
             </p>
             <p className="text-xs leading-relaxed text-white/55">
               {publication.proceedings}{" "}
-              <span className="italic text-brand-light/60">(Awaiting approval)</span>{" "}
-              · Scopus-indexed journal for selected papers
+              <span className="italic text-brand-light/60">
+                ({publication.proceedingsStatus})
+              </span>{" "}
+              · {publication.approvalStatement}
             </p>
           </div>
         </div>
@@ -139,6 +142,26 @@ export function Footer() {
             <MapPin className="mt-0.5 size-4 shrink-0 text-brand" />
             {conference.location}
           </p>
+
+          <a
+            href={contact.website}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex gap-2 text-sm text-white/70 transition-colors hover:text-brand-light"
+          >
+            <Globe className="mt-0.5 size-4 shrink-0 text-brand" />
+            <span className="break-all">{contact.website}</span>
+          </a>
+
+          <a
+            href={contact.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex gap-2 text-sm text-white/70 transition-colors hover:text-brand-light"
+          >
+            <ExternalLink className="mt-0.5 size-4 shrink-0 text-brand" />
+            <span>Instagram: @aisgeconference</span>
+          </a>
         </div>
       </div>
 

@@ -4,31 +4,31 @@
  */
 
 export const conference = {
-  name: "AISGE2027",
-  shortName: "AISGE2027",
+  name: "AI-SGE 2027",
+  shortName: "AI-SGE 2027",
   fullName:
-    "International Conference on AI and Sustainable Green Energy for Future Electrification",
+    "First International Conference on Artificial Intelligence and Sustainable Green Energy Technologies for Future Electrification",
   edition: "1st Edition",
   description:
-    "AISGE2027 brings together researchers, academicians, and industry professionals from across the world to exchange ideas and present innovations in artificial intelligence, sustainable energy technologies, and future electrification systems.",
+    "AI-SGE 2027 brings together researchers, academicians, and industry professionals to advance AI-enabled sustainable energy, power electronics, smart grids, electric mobility, and hydrogen technologies.",
   host: "SRM Institute of Science and Technology",
   location:
-    "Mini Hall, Dr. T.P Ganesan Auditorium, SRM Institute of Science and Technology, Kattankulathur Campus, Chennai, India",
-  locationShort: "Mini Hall, Dr. T.P Ganesan Auditorium, SRM IST Kattankulathur, Chennai",
+    "Mini Hall, Dr. T. P. Ganesan Auditorium, SRM Institute of Science and Technology, Kattankulathur, India",
+  locationShort: "Mini Hall, Dr. T. P. Ganesan Auditorium, SRMIST, Kattankulathur, India",
   partner:
-    "Universiti Tenaga Nasional (UNITEN) Malaysia & Universitas Ahmad Dahlan (UAD) Indonesia",
+    "Universiti Tenaga Nasional (UNITEN), Malaysia & Universitas Ahmad Dahlan (UAD), Indonesia",
   partners: [
     "Universiti Tenaga Nasional (UNITEN), Malaysia",
     "Universitas Ahmad Dahlan (UAD), Indonesia",
   ],
-  /** Three-row organisation credit shown on hero card and popup. */
+  /** Organising institutions shown on hero card and popup. */
   organisedWith:
-    "SRM Institute of Science and Technology & Universiti Tenaga Nasional (UNITEN), Malaysia & Universitas Ahmad Dahlan (UAD), Indonesia",
+    "Department of Electrical and Electronics Engineering & Department of Electronics and Instrumentation Engineering, SRM Institute of Science and Technology, Kattankulathur, India; Universiti Tenaga Nasional (UNITEN), Malaysia; and Universitas Ahmad Dahlan (UAD), Indonesia",
   sparkLine:
     "In association with Scheme for Promotion of Academic and Research Collaboration (SPARC)",
   ministryLine: "Ministry of Education",
   venueNote:
-    "Hosted at Mini Hall, Dr. T.P Ganesan Auditorium within the SRM IST Kattankulathur campus near Chennai, one of India's major educational and technological hubs, offering a vibrant academic environment with world-class infrastructure.",
+    "Hosted at Mini Hall, Dr. T. P. Ganesan Auditorium within the SRM IST Kattankulathur campus near Chennai, one of India's major educational and technological hubs, offering a vibrant academic environment with world-class infrastructure.",
   cmtAcknowledgment:
     "The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.",
 } as const;
@@ -52,10 +52,19 @@ export const submission = {
 export const isSubmissionOpen = Boolean(submission.portalUrl);
 
 export const publication = {
-  headline: "Springer LNEE and Scopus-Indexed Publication",
-  proceedings: "Lecture Notes on Electrical Engineering (Springer)",
+  headline: "Publication Opportunities",
+  proceedings: "Lecture Notes in Electrical Engineering (Springer)",
+  proceedingsStatus: "Awaiting Approval",
+  journals: [
+    "International Journal of Advances in Applied Sciences (IJAAS)",
+    "International Journal of Informatics and Communication Technology (IJ-ICT)",
+  ],
+  journalStatement:
+    "Selected high-quality papers will be recommended for publication in the following Scopus Indexed journals, subject to their respective peer-review processes and editorial approval.",
+  approvalStatement:
+    "Publication is subject to peer review and publisher approval.",
   summary:
-    "All accepted and presented papers will be submitted for publication in Lecture Notes on Electrical Engineering (Springer). Selected extended versions of high-quality papers will be considered for publication in Scopus-indexed journals post peer-review.",
+    "Springer Proceedings: Lecture Notes in Electrical Engineering (Awaiting Approval). Selected high-quality papers will be recommended for publication in International Journal of Advances in Applied Sciences (IJAAS) and International Journal of Informatics and Communication Technology (IJ-ICT), subject to their respective peer-review processes and editorial approval. Publication is subject to peer review and publisher approval.",
 } as const;
 
 export const tracks = [
@@ -89,11 +98,11 @@ export const objectives = [
 
 /** Scrolling announcement strip on the home page. */
 export const newsTicker = [
-  "🎉 AISGE2027 — 1st International Conference organized by SRM IST, UNITEN Malaysia & UAD Indonesia",
-  "📅 Conference Dates: 18–19 March 2027 | Pre-Conference Workshop: 15–16 March 2027",
+  "🎉 AI-SGE 2027 — First International Conference jointly organised by Dept. of EEE & Dept. of EIE (SRMIST), UNITEN Malaysia & UAD Indonesia",
+  "📅 Conference Dates: 18–19 March 2027 | Pre-Conference Workshop: 16–17 March 2027",
   "📝 Paper Submission via Microsoft CMT",
-  "📖 Accepted papers to be published in Springer LNEE (Scopus / ESCI indexed)",
-  "🌍 Selected papers invited for Scopus-indexed journal publication post peer-review",
-  "🗓️ Digest Submission Deadline: 1 March 2027",
-  "📍 Venue: Mini Hall, Dr. T.P Ganesan Auditorium, SRM IST Kattankulathur Campus, Chennai, India",
+  "📖 Springer Proceedings: Lecture Notes in Electrical Engineering (Awaiting Approval)",
+  "🌍 Selected high-quality papers recommended for Scopus Indexed journals (IJAAS & IJ-ICT), subject to peer review & editorial approval",
+  "🗓️ Digest Submission Deadline: 15 January 2027",
+  "📍 Venue: Mini Hall, Dr. T. P. Ganesan Auditorium, SRMIST, Kattankulathur, India",
 ] as const;

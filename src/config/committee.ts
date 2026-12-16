@@ -11,7 +11,7 @@ import type { CommitteeSection, Person } from "./types";
 
 // ── CHIEF PATRONS ──────────────────────────────────────────────────────────
 const chiefPatrons: Person[] = [
-  { name: "Dr. T. R. Paarivendhar", role: "Chancellor, SRMIST" },
+  { name: "Dr. T. R. Paarivendar", role: "Chancellor, SRMIST" },
   { name: "Dr. P. Ravi Pachaimuthu", role: "Pro-Chancellor (Administration), SRMIST" },
   { name: "Dr. Sathyanarayanan", role: "Pro-Chancellor (Academics), SRMIST" },
 ];
@@ -20,31 +20,31 @@ const chiefPatrons: Person[] = [
 const patrons: Person[] = [
   { name: "Prof. C. Muthamizhchelvan", role: "Vice Chancellor, SRMIST" },
   { name: "Prof. S. Ponnusamy", role: "Registrar, SRMIST" },
-  { name: "Prof. M. Leenus Jesu Martin", role: "Dean, Faculty of Engineering & Technology, SRMIST" },
+  { name: "Prof. M. Leenus Jesu Martin", role: "Dean, Faculty of E&T, SRMIST" },
   { name: "Prof. B. Neppolian", role: "Dean Research, SRMIST" },
 ];
 
 // ── CONFERENCE CHAIRS ──────────────────────────────────────────────────────
 const conferenceChairs: Person[] = [
-  { name: "Prof. K. Vijayakumar", role: "Chairperson, School of EEE, SRMIST" },
+  { name: "Prof. K. Vijayakumar", role: "Chairperson, SoEEE, SRMIST" },
   {
     name: "Prof. Ir. Dr. Vigna Kumaran Ramachandaramurthy",
-    role: "Deputy Vice-Chancellor (Research and Innovation), UNITEN, Malaysia",
+    role: "Deputy Vice-Chancellor (Research and Innovation), UNITEN",
   },
   {
     name: "Prof. Dr. Ir. Sunardi",
-    role: "Professor and Vice Rector of Academic Affairs, UAD, Indonesia",
+    role: "Professor and Vice Rector of Academic Affairs, UAD",
   },
 ];
 
 // ── CONVENERS ──────────────────────────────────────────────────────────────
 const conveners: Person[] = [
-  { name: "Prof. R. Sridhar", role: "Professor and Head, Dept of EEE, SRMIST – KTR" },
+  { name: "Prof. R. Sridhar", role: "Professor and Head, Dept of EEE, SRMIST - KTR" },
   { name: "Prof. G. Joselin Retna Kumar", role: "Professor and Head, Dept of EIE, SRMIST" },
-  { name: "Ir. Ts. Dr. Prem Gunnasegaran", role: "Senior Lecturer, Dept of Mechanical Engineering, UNITEN, Malaysia" },
+  { name: "Ir. Ts. Dr. Prem Gunnasegaran", role: "Senior Lecturer, Dept of Mech, UNITEN" },
   {
     name: "Prof. Dr. Ir. Tole Sutikno",
-    role: "Professor and Head, Master Program of Electrical Engineering, UAD, Indonesia",
+    role: "Professor and Head, Master Program of Electrical Engineering, UAD",
   },
 ];
 
@@ -52,10 +52,10 @@ const conveners: Person[] = [
 const coConveners: Person[] = [
   { name: "Dr. R. Narayanamoorthi", role: "Associate Professor, Dept of EEE, SRMIST" },
   { name: "Dr. U. Sowmmiya", role: "Associate Professor, Dept of EEE, SRMIST" },
-  { name: "Dr. M. N. M. Ansari", role: "Associate Professor, Dept of Mechanical Engineering, UNITEN, Malaysia" },
+  { name: "Dr. M. N. M. Ansari", role: "Associate Professor, Dept of Mech, UNITEN" },
   {
     name: "Dr. Ir. Imam Riadi",
-    role: "Professor and Secretary, Doctoral Program of Informatics, UAD, Indonesia",
+    role: "Professor and Secretary, Doctoral Program of Informatics, UAD",
   },
 ];
 
@@ -67,14 +67,14 @@ const organisingCommittee: Person[] = [
   { name: "Dr. N. Chellammal", role: "Professor, Dept of EEE, SRMIST" },
   { name: "Dr. D. Suchitra", role: "Professor, Dept of EEE, SRMIST" },
   { name: "Dr. A. Vimala Juliet", role: "Professor, Dept of EIE, SRMIST" },
-  { name: "Dr. Vignesh Vicki Wanatasanappan", role: "Senior Lecturer, Dept of Mechanical Engineering, UNITEN, Malaysia" },
+  { name: "Dr. Vignesh Vicki Wanatasanappan", role: "Senior Lecturer, Dept of Mech, UNITEN" },
   {
     name: "Dr. Ir. Abdul Fadlil",
-    role: "Professor and Head, Doctoral Program of Informatics, UAD, Indonesia",
+    role: "Professor and Head, Doctoral Program of Informatics, UAD",
   },
   {
     name: "Dr. Ir. Anton Yudhana",
-    role: "Professor and Director, Institute for Research and Community Service, UAD, Indonesia",
+    role: "Professor and Director of the Institute for Research and Community Service, UAD",
   },
 ];
 
@@ -183,7 +183,7 @@ export const committeeSections: CommitteeSection[] = [
     id: "conveners",
     title: "Conveners & Co-Conveners",
     description:
-      "Responsible for the overall coordination and execution of AISGE2027 across all three partner institutions.",
+      "Responsible for the overall coordination and execution of AI-SGE 2027 across all three partner institutions.",
     groups: [
       { title: "Conveners", members: conveners },
       { title: "Co-Conveners", members: coConveners },

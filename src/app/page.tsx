@@ -109,7 +109,7 @@ export default function HomePage() {
               </p>
               <div className="border-t border-white/15 pt-3 text-center sm:col-span-2 space-y-1">
                 <p className="text-sm text-white/75">
-                  Jointly organised with{" "}
+                  Jointly organised by{" "}
                   <strong className="text-brand-light">{conference.organisedWith}</strong>
                 </p>
                 <p className="text-sm text-white/75">{conference.sparkLine}</p>
@@ -223,16 +223,23 @@ export default function HomePage() {
                   {publication.headline}
                 </h2>
                 <p className="mt-4 leading-8 text-muted-foreground">
-                  Accepted and presented papers will be published in{" "}
-                  <strong className="text-brand-dark">
-                    {publication.proceedings}
-                  </strong>
-                  . Extended versions of selected papers will be invited for
-                  publication in a{" "}
-                  <strong className="text-brand-dark">
-                    Scopus-indexed journal
-                  </strong>{" "}
-                  following an independent peer-review process.
+                  <strong className="text-brand-dark">Springer Proceedings:</strong>{" "}
+                  {publication.proceedings}{" "}
+                  <span className="font-semibold text-brand-dark">
+                    ({publication.proceedingsStatus})
+                  </span>
+                  .
+                </p>
+                <p className="mt-3 leading-8 text-muted-foreground">
+                  {publication.journalStatement}
+                </p>
+                <ul className="mt-2 list-disc pl-5 text-sm leading-7 font-medium text-brand-dark">
+                  {publication.journals.map((journal) => (
+                    <li key={journal}>{journal}</li>
+                  ))}
+                </ul>
+                <p className="mt-3 text-sm font-medium text-muted-foreground">
+                  {publication.approvalStatement}
                 </p>
               </div>
             </div>
@@ -318,11 +325,24 @@ export default function HomePage() {
               {conference.description}
             </p>
             <p className="mt-4 leading-8 text-muted-foreground">
-              The conference brings together the academic strengths of{" "}
-              <strong className="text-brand-dark">{conference.host}</strong> and international partner universities including{" "}
-              <strong className="text-brand-dark">UNITEN (Malaysia)</strong> and{" "}
-              <strong className="text-brand-dark">Universitas Ahmad Dahlan (Indonesia)</strong>,
-              fostering a global dialogue on sustainable energy and AI.
+              Jointly organised by{" "}
+              <strong className="text-brand-dark">
+                Department of Electrical and Electronics Engineering
+              </strong>{" "}
+              and{" "}
+              <strong className="text-brand-dark">
+                Department of Electronics and Instrumentation Engineering
+              </strong>
+              , {conference.host} - Kattankulathur,{" "}
+              <strong className="text-brand-dark">
+                Universiti Tenaga Nasional (UNITEN), Malaysia
+              </strong>{" "}
+              and{" "}
+              <strong className="text-brand-dark">
+                Universitas Ahmad Dahlan (UAD), Indonesia
+              </strong>
+              , the conference is envisioned as a recurring event hosted by the
+              three partner universities on a rotational basis.
             </p>
             <Link
               href="/about"

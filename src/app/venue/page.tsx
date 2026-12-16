@@ -45,7 +45,7 @@ export default function VenuePage() {
                 Venue Address
               </p>
               <h2 className="mt-2 text-2xl font-black text-brand-dark sm:text-3xl">
-                Mini Hall, Dr. T.P Ganesan Auditorium
+                {contact.address.venue}
               </h2>
               <address className="mt-4 text-base not-italic leading-8 text-muted-foreground">
                 <strong className="block font-semibold text-brand-dark">
@@ -80,7 +80,7 @@ export default function VenuePage() {
             allowFullScreen
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            title="Map of Mini Hall, Dr. T.P Ganesan Auditorium, SRM IST Kattankulathur Campus"
+            title="Map of Mini Hall, Dr. T. P. Ganesan Auditorium, SRM Institute of Science and Technology, Kattankulathur"
           />
         </div>
       </section>
