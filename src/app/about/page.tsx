@@ -3,6 +3,7 @@ import { Building2, Cpu, Globe, GraduationCap, Target, Zap } from "lucide-react"
 import { PageHero } from "@/components/layout/PageHero";
 import { SectionHeading } from "@/components/layout/SectionHeading";
 import { DeadlinesTable } from "@/components/sections/DeadlinesTable";
+import { Reveal } from "@/components/ui/Reveal";
 import { conference, objectives } from "@/config";
 
 export const metadata: Metadata = {
@@ -133,28 +134,27 @@ export default function AboutPage() {
             title={`Institutions behind ${conference.shortName}`}
             align="center"
           />
-          {profiles.map((profile) => (
-            <article
-              key={profile.title}
-              className="content-card grid gap-6 p-7 md:grid-cols-[auto_1fr] md:p-9"
-            >
-              <div className="flex size-14 items-center justify-center rounded-2xl bg-brand-dark text-white">
-                <profile.icon className="size-7" />
-              </div>
-              <div>
-                <h3 className="text-2xl font-black text-brand-dark">
-                  {profile.title}
-                </h3>
-                {profile.paragraphs.map((paragraph) => (
-                  <p
-                    key={paragraph}
-                    className="mt-4 leading-8 text-muted-foreground"
-                  >
-                    {paragraph}
-                  </p>
-                ))}
-              </div>
-            </article>
+          {profiles.map((profile, i) => (
+            <Reveal key={profile.title} variant="fade-up" delay={i * 75}>
+              <article className="content-card grid gap-6 p-7 md:grid-cols-[auto_1fr] md:p-9">
+                <div className="flex size-14 items-center justify-center rounded-2xl bg-brand-dark text-white">
+                  <profile.icon className="size-7" />
+                </div>
+                <div>
+                  <h3 className="text-2xl font-black text-brand-dark">
+                    {profile.title}
+                  </h3>
+                  {profile.paragraphs.map((paragraph) => (
+                    <p
+                      key={paragraph}
+                      className="mt-4 leading-8 text-muted-foreground"
+                    >
+                      {paragraph}
+                    </p>
+                  ))}
+                </div>
+              </article>
+            </Reveal>
           ))}
         </div>
       </section>

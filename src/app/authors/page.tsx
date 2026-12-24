@@ -8,6 +8,7 @@ import {
 import { PageHero } from "@/components/layout/PageHero";
 import { SectionHeading } from "@/components/layout/SectionHeading";
 import { AuthorResources } from "@/components/sections/AuthorResources";
+import { Reveal } from "@/components/ui/Reveal";
 import { conference, dates, isSubmissionOpen, submission } from "@/config";
 
 export const metadata: Metadata = {
@@ -80,25 +81,27 @@ export default function AuthorsPage() {
       {/* Copyright form */}
       <section className="bg-muted/55 py-12 lg:py-16">
         <div className="container">
-          <div className="mx-auto max-w-4xl content-card p-8">
-            <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
-              <div>
-                <ShieldCheck className="size-9 text-brand" />
-                <h2 className="mt-4 text-xl font-black text-brand-dark">
-                  Copyright Transfer Form
-                </h2>
-                <p className="mt-2 text-sm leading-7 text-muted-foreground">
-                  Authors of accepted papers must complete and submit the copyright
-                  transfer / consent-to-publish form. The form is made available in{" "}
-                  {submission.platform} after acceptance.
-                </p>
+          <div className="mx-auto max-w-4xl">
+            <Reveal variant="fade-up" className="content-card p-8">
+              <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+                <div>
+                  <ShieldCheck className="size-9 text-brand" />
+                  <h2 className="mt-4 text-xl font-black text-brand-dark">
+                    Copyright Transfer Form
+                  </h2>
+                  <p className="mt-2 text-sm leading-7 text-muted-foreground">
+                    Authors of accepted papers must complete and submit the copyright
+                    transfer / consent-to-publish form. The form is made available in{" "}
+                    {submission.platform} after acceptance.
+                  </p>
+                </div>
+                <div className="shrink-0">
+                  <span className="inline-flex items-center gap-2 rounded-full bg-muted px-5 py-2.5 text-sm font-bold text-muted-foreground">
+                    <Download className="size-4" /> Available via {submission.platform} after acceptance
+                  </span>
+                </div>
               </div>
-              <div className="shrink-0">
-                <span className="inline-flex items-center gap-2 rounded-full bg-muted px-5 py-2.5 text-sm font-bold text-muted-foreground">
-                  <Download className="size-4" /> Available via {submission.platform} after acceptance
-                </span>
-              </div>
-            </div>
+            </Reveal>
           </div>
         </div>
       </section>

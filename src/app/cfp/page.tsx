@@ -12,6 +12,7 @@ import { PageHero } from "@/components/layout/PageHero";
 import { SectionHeading } from "@/components/layout/SectionHeading";
 import { AuthorResources } from "@/components/sections/AuthorResources";
 import { DeadlinesTable } from "@/components/sections/DeadlinesTable";
+import { Reveal } from "@/components/ui/Reveal";
 import {
   conference,
   isSubmissionOpen,
@@ -120,16 +121,15 @@ export default function CallForPapersPage() {
             align="center"
           />
           <div className="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-            {tracks.map((track) => (
-              <article
-                key={track}
-                className="content-card flex items-start gap-4 p-5"
-              >
-                <div className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-brand-dark text-white">
-                  <Zap className="size-5" />
-                </div>
-                <h3 className="pt-1.5 font-bold text-brand-dark">{track}</h3>
-              </article>
+            {tracks.map((track, i) => (
+              <Reveal key={track} variant="fade-up" delay={(i % 6) * 60}>
+                <article className="content-card flex h-full items-start gap-4 p-5">
+                  <div className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-brand-dark text-white">
+                    <Zap className="size-5" />
+                  </div>
+                  <h3 className="pt-1.5 font-bold text-brand-dark">{track}</h3>
+                </article>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -189,7 +189,7 @@ export default function CallForPapersPage() {
 
       {/* Publication */}
       <section className="container pb-20 lg:pb-24">
-        <div className="rounded-3xl bg-brand-dark p-8 text-white sm:p-10">
+        <Reveal variant="fade-up" className="rounded-3xl bg-brand-dark p-8 text-white sm:p-10">
           <ShieldCheck className="size-9 text-brand-light" />
           <h2 className="mt-5 text-2xl font-black">{publication.headline}</h2>
           <p className="mt-4 max-w-4xl leading-8 text-white/85">
@@ -207,7 +207,7 @@ export default function CallForPapersPage() {
           <p className="mt-4 text-sm font-medium text-brand-light/90">
             {publication.approvalStatement}
           </p>
-        </div>
+        </Reveal>
       </section>
     </div>
   );

@@ -9,6 +9,7 @@ import {
   Monitor,
 } from "lucide-react";
 import { SectionHeading } from "@/components/layout/SectionHeading";
+import { Reveal } from "@/components/ui/Reveal";
 import { authorResources } from "@/data/authorResources";
 import { cn } from "@/lib/utils";
 
@@ -38,7 +39,7 @@ export function AuthorResources({
         )}
 
         {/* ── 1. MICROSOFT WORD TEMPLATES ── */}
-        <div className={cn(showHeading ? "mt-12" : "mt-0")}>
+        <Reveal variant="fade-up" className={cn(showHeading ? "mt-12" : "mt-0")}>
           <div className="mb-6 flex flex-col gap-1">
             <h3 className="text-xl font-black text-brand-dark">
               Microsoft Word Templates
@@ -156,10 +157,10 @@ export function AuthorResources({
               </div>
             </div>
           </div>
-        </div>
+        </Reveal>
 
         {/* ── 2. AUTHOR GUIDES & DOCUMENTATION ── */}
-        <div className="mt-12">
+        <Reveal variant="fade-up" delay={75} className="mt-12">
           <div className="mb-6 flex flex-col gap-1">
             <h3 className="text-xl font-black text-brand-dark">
               Author Guides & Instructions
@@ -241,10 +242,10 @@ export function AuthorResources({
               </div>
             </div>
           </div>
-        </div>
+        </Reveal>
 
         {/* ── 3. LATEX AUTHORS (DISTINCT & SEPARATE) ── */}
-        <div className="mt-10 rounded-2xl border border-brand/25 bg-gradient-to-r from-secondary/60 via-white to-secondary/30 p-6 sm:p-8">
+        <Reveal variant="fade-up" delay={100} className="mt-10 rounded-2xl border border-brand/25 bg-gradient-to-r from-secondary/60 via-white to-secondary/30 p-6 sm:p-8">
           <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
             <div className="max-w-2xl">
               <div className="flex items-center gap-2.5">
@@ -278,7 +279,7 @@ export function AuthorResources({
               </a>
             </div>
           </div>
-        </div>
+        </Reveal>
       </div>
     </section>
   );

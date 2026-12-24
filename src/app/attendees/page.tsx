@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowRight, Award, CalendarDays, CheckCircle2, FileText, Users } from "lucide-react";
 import { PageHero } from "@/components/layout/PageHero";
 import { SectionHeading } from "@/components/layout/SectionHeading";
+import { Reveal } from "@/components/ui/Reveal";
 import { conference, conferenceWindow } from "@/config";
 
 export const metadata: Metadata = {
@@ -132,16 +133,18 @@ export default function AttendeesPage() {
         <div className="mx-auto max-w-4xl">
           <SectionHeading eyebrow="Certification" title="Certificates" />
           <div className="mt-8 grid gap-5 sm:grid-cols-2">
-            {certificates.map((certificate) => (
-              <div key={certificate.title} className="content-card p-7">
-                <Award className="size-8 text-brand" />
-                <h3 className="mt-4 text-lg font-black text-brand-dark">
-                  {certificate.title}
-                </h3>
-                <p className="mt-3 text-sm leading-7 text-muted-foreground">
-                  {certificate.description}
-                </p>
-              </div>
+            {certificates.map((certificate, i) => (
+              <Reveal key={certificate.title} variant="fade-up" delay={i * 90}>
+                <div className="content-card h-full p-7">
+                  <Award className="size-8 text-brand" />
+                  <h3 className="mt-4 text-lg font-black text-brand-dark">
+                    {certificate.title}
+                  </h3>
+                  <p className="mt-3 text-sm leading-7 text-muted-foreground">
+                    {certificate.description}
+                  </p>
+                </div>
+              </Reveal>
             ))}
           </div>
         </div>

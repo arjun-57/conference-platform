@@ -18,55 +18,61 @@
     sans-serif;
   --font-mono: "Cascadia Code", Consolas, ui-monospace, monospace;
 
-  /* Brand palette — vibrant sky blue + warm amber/gold accent */
-  --color-brand-dark: #0c2d48;
-  --color-brand: #0ea5e9;
-  --color-brand-light: #f59e0b;
+  /* Brand palette — Deep Navy Blue, Sustainable Green & Lime Green accents */
+  --color-brand-dark: #293E9B;
+  --color-brand: #37A567;
+  --color-brand-light: #ADD91E;
+  --color-sky-cyan: #B1E5F3;
+  --color-soft-lime: #DFF09E;
+  --color-ice-blue: #E1F1F6;
 
   /* Semantic colours */
-  --color-background: #f0f9ff;
-  --color-foreground: #0c2d48;
-  --color-card: #ffffff;
-  --color-card-foreground: #0c2d48;
-  --color-popover: #ffffff;
-  --color-popover-foreground: #0c2d48;
-  --color-primary: #0ea5e9;
-  --color-primary-foreground: #ffffff;
-  --color-secondary: #e0f2fe;
-  --color-secondary-foreground: #0c2d48;
-  --color-muted: #dbeafe;
-  --color-muted-foreground: #1e4d6b;
-  --color-accent: #f59e0b;
-  --color-accent-foreground: #ffffff;
+  --color-background: #FFFFFF;
+  --color-foreground: #293E9B;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #293E9B;
+  --color-popover: #FFFFFF;
+  --color-popover-foreground: #293E9B;
+  --color-primary: #293E9B;
+  --color-primary-foreground: #FFFFFF;
+  --color-secondary: #DFF09E;
+  --color-secondary-foreground: #293E9B;
+  --color-muted: #E1F1F6;
+  --color-muted-foreground: #334890;
+  --color-accent: #ADD91E;
+  --color-accent-foreground: #293E9B;
   --color-destructive: #dc2626;
-  --color-border: #bae6fd;
-  --color-input: #bae6fd;
-  --color-ring: #0ea5e9;
+  --color-border: #B1E5F3;
+  --color-input: #B1E5F3;
+  --color-ring: #37A567;
 }
 
 :root {
-  --brand-dark: #0c2d48;
-  --brand: #0ea5e9;
-  --brand-light: #f59e0b;
+  --brand-dark: #293E9B;
+  --brand: #37A567;
+  --brand-light: #ADD91E;
+  --sky-cyan: #B1E5F3;
+  --soft-lime: #DFF09E;
+  --ice-blue: #E1F1F6;
 
-  --background: #f0f9ff;
-  --foreground: #0c2d48;
-  --card: #ffffff;
-  --card-foreground: #0c2d48;
-  --popover: #ffffff;
-  --popover-foreground: #0c2d48;
-  --primary: #0ea5e9;
-  --primary-foreground: #ffffff;
-  --secondary: #e0f2fe;
-  --secondary-foreground: #0c2d48;
-  --muted: #dbeafe;
-  --muted-foreground: #1e4d6b;
-  --accent: #f59e0b;
-  --accent-foreground: #ffffff;
+  --background: #FFFFFF;
+  --foreground: #293E9B;
+  --card: #FFFFFF;
+  --card-foreground: #293E9B;
+  --popover: #FFFFFF;
+  --popover-foreground: #293E9B;
+  --primary: #293E9B;
+  --primary-foreground: #FFFFFF;
+  --secondary: #DFF09E;
+  --secondary-foreground: #293E9B;
+  --muted: #E1F1F6;
+  --muted-foreground: #334890;
+  --accent: #ADD91E;
+  --accent-foreground: #293E9B;
   --destructive: #dc2626;
-  --border: #bae6fd;
-  --input: #bae6fd;
-  --ring: #0ea5e9;
+  --border: #B1E5F3;
+  --input: #B1E5F3;
+  --ring: #37A567;
   --radius: 0.75rem;
 }
 
@@ -107,12 +113,12 @@
     position: relative;
     isolation: isolate;
     overflow: hidden;
-    background-color: #0c2d48;
+    background-color: #293E9B;
     background-image:
-      linear-gradient(90deg, rgba(8, 20, 36, 0.96), rgba(12, 45, 72, 0.84)),
+      linear-gradient(90deg, rgba(41, 62, 155, 0.9), rgba(41, 62, 155, 0.74)),
       radial-gradient(circle at 85% 20%,
-        rgba(245, 158, 11, 0.25),
-        transparent 35%),
+        rgba(177, 229, 243, 0.3),
+        transparent 38%),
       url("/images/conference-hero.jpg");
     background-position: center;
     background-size: cover;
@@ -121,18 +127,114 @@
   /* Shared card surface used across all pages. */
   .content-card {
     background-color: #ffffff;
-    border: 1px solid #bae6fd;
+    border: 1px solid #B1E5F3;
     border-radius: 1rem;
-    box-shadow: 0 1px 4px 0 rgba(14, 165, 233, 0.07);
+    box-shadow: 0 1px 4px 0 rgba(41, 62, 155, 0.06);
     transition:
-      border-color 0.18s ease,
-      box-shadow 0.18s ease;
+      transform 0.22s ease,
+      border-color 0.22s ease,
+      box-shadow 0.22s ease;
   }
 
   .content-card:hover {
-    border-color: rgba(14, 165, 233, 0.5);
-    box-shadow: 0 4px 18px 0 rgba(14, 165, 233, 0.15);
+    transform: translateY(-2px);
+    border-color: rgba(55, 165, 103, 0.55);
+    box-shadow: 0 8px 22px 0 rgba(41, 62, 155, 0.14);
   }
+}
+
+/* Hero staggered entrance animations & subtle route transitions. */
+@keyframes fade-in-only {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fade-up-soft {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-in-right-soft {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes page-enter-soft {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-fade-in {
+  animation: fade-in-only 480ms ease-out both;
+}
+
+.hero-fade-up {
+  animation: fade-up-soft 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-slide-right {
+  animation: slide-in-right-soft 580ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-delay-100 { animation-delay: 90ms; }
+.hero-delay-200 { animation-delay: 180ms; }
+.hero-delay-300 { animation-delay: 260ms; }
+.hero-delay-400 { animation-delay: 340ms; }
+.hero-delay-500 { animation-delay: 420ms; }
+
+.page-enter {
+  animation: page-enter-soft 280ms ease-out both;
+}
+
+/* Scroll-triggered reveal transitions driven by Reveal.tsx. */
+.reveal-item {
+  transition:
+    opacity 500ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-item[data-reveal="hidden"] {
+  opacity: 0;
+}
+
+.reveal-item[data-reveal="hidden"][data-reveal-variant="fade-up"] {
+  transform: translateY(20px);
+}
+
+.reveal-item[data-reveal="hidden"][data-reveal-variant="slide-left"] {
+  transform: translateX(-24px);
+}
+
+.reveal-item[data-reveal="hidden"][data-reveal-variant="slide-right"] {
+  transform: translateX(24px);
+}
+
+.reveal-item[data-reveal="visible"] {
+  opacity: 1;
+  transform: translate(0, 0);
 }
 
 /* News ticker marquee. Duplicated content scrolls to -50% for a seamless loop. */
@@ -178,7 +280,11 @@
   }
 
   .ticker-track,
-  .hero-slide {
+  .hero-slide,
+  .hero-fade-in,
+  .hero-fade-up,
+  .hero-slide-right,
+  .page-enter {
     animation: none;
   }
 

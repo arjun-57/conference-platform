@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { BadgeIndianRupee, CheckCircle2, Mail } from "lucide-react";
 import { PageHero } from "@/components/layout/PageHero";
 import { SectionHeading } from "@/components/layout/SectionHeading";
+import { Reveal } from "@/components/ui/Reveal";
 import { conference, contact, sponsorship } from "@/config";
 
 export const metadata: Metadata = {
@@ -40,22 +41,24 @@ export default function SponsorsPage() {
         </div>
 
         <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {sponsorship.tiers.map((tier) => (
-            <article key={tier.tier} className="content-card p-6">
-              <BadgeIndianRupee className="size-7 text-brand" />
-              <div className="mt-5 flex items-start justify-between gap-3">
-                <h3 className="text-xl font-black text-brand-dark">
-                  {tier.tier}
-                </h3>
-                <span className="rounded-full bg-brand-light/40 px-3 py-1 text-sm font-bold text-brand-dark">
-                  {tier.amount}
-                </span>
-              </div>
-              <p className="mt-5 text-muted-foreground">{tier.booth}</p>
-              <p className="mt-2 text-sm text-muted-foreground">
-                {sponsorship.inclusion}
-              </p>
-            </article>
+          {sponsorship.tiers.map((tier, i) => (
+            <Reveal key={tier.tier} variant="fade-up" delay={(i % 3) * 75}>
+              <article className="content-card h-full p-6">
+                <BadgeIndianRupee className="size-7 text-brand" />
+                <div className="mt-5 flex items-start justify-between gap-3">
+                  <h3 className="text-xl font-black text-brand-dark">
+                    {tier.tier}
+                  </h3>
+                  <span className="rounded-full bg-brand-light/40 px-3 py-1 text-sm font-bold text-brand-dark">
+                    {tier.amount}
+                  </span>
+                </div>
+                <p className="mt-5 text-muted-foreground">{tier.booth}</p>
+                <p className="mt-2 text-sm text-muted-foreground">
+                  {sponsorship.inclusion}
+                </p>
+              </article>
+            </Reveal>
           ))}
         </div>
 

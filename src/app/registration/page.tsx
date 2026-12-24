@@ -15,6 +15,7 @@ import {
 import type { LucideIcon } from "lucide-react";
 import { PageHero } from "@/components/layout/PageHero";
 import { SectionHeading } from "@/components/layout/SectionHeading";
+import { Reveal } from "@/components/ui/Reveal";
 import {
   accommodation,
   bankAccount,
@@ -123,7 +124,7 @@ export default function RegistrationPage() {
       <section className="bg-muted/55 py-16 lg:py-20">
         <div className="container">
           <div className="mx-auto max-w-4xl space-y-8">
-            <div className="content-card p-8 md:p-10">
+            <Reveal variant="fade-up" className="content-card p-8 md:p-10">
               <Landmark className="size-9 text-brand" />
               <p className="mt-5 text-sm font-bold uppercase tracking-widest text-brand">
                 Payment
@@ -175,10 +176,10 @@ export default function RegistrationPage() {
                   </tbody>
                 </table>
               </div>
-            </div>
+            </Reveal>
 
             {/* Accommodation card */}
-            <div className="content-card p-8 md:p-10">
+            <Reveal variant="fade-up" className="content-card p-8 md:p-10">
               <Hotel className="size-9 text-brand" />
               <p className="mt-5 text-sm font-bold uppercase tracking-widest text-brand">
                 Stay
@@ -240,7 +241,7 @@ export default function RegistrationPage() {
                 </a>
                 .
               </p>
-            </div>
+            </Reveal>
           </div>
         </div>
       </section>

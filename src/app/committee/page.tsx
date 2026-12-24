@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { PageHero } from "@/components/layout/PageHero";
+import { Reveal } from "@/components/ui/Reveal";
 import { committeeSections, conference, orTBD } from "@/config";
 import type { CommitteeGroup } from "@/config";
 
@@ -20,15 +21,18 @@ function MemberGroup({ group }: { group: CommitteeGroup }) {
       {hasMembers && (
         <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {group.members.map((member, i) => (
-            <li
+            <Reveal
               key={`${member.name ?? "pending"}-${i}`}
-              className="rounded-xl border border-border bg-white p-4 transition-colors hover:border-brand/40"
+              variant="fade-up"
+              delay={(i % 6) * 50}
             >
-              <p className="font-semibold text-brand-dark">
-                {orTBD(member.name)}
-              </p>
-              <p className="mt-1 text-sm text-muted-foreground">{member.role}</p>
-            </li>
+              <li className="content-card h-full rounded-xl p-4">
+                <p className="font-semibold text-brand-dark">
+                  {orTBD(member.name)}
+                </p>
+                <p className="mt-1 text-sm text-muted-foreground">{member.role}</p>
+              </li>
+            </Reveal>
           ))}
         </ul>
       )}

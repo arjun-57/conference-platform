@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { CalendarDays, Download, Mail, MapPin, Phone, Users } from "lucide-react";
 import { PageHero } from "@/components/layout/PageHero";
 import { SectionHeading } from "@/components/layout/SectionHeading";
+import { Reveal } from "@/components/ui/Reveal";
 import {
   conference,
   conferenceWindow,
@@ -81,7 +82,7 @@ export default function ProgramPage() {
       {/* Pre-conference workshop */}
       <section className="bg-muted/55 py-16 lg:py-20">
         <div className="container">
-          <div className="content-card grid gap-8 p-8 md:grid-cols-[auto_1fr] md:p-10">
+          <Reveal variant="fade-up" className="content-card grid gap-8 p-8 md:grid-cols-[auto_1fr] md:p-10">
             <div className="flex size-14 shrink-0 items-center justify-center rounded-2xl bg-brand-dark text-white">
               <Users className="size-7" />
             </div>
@@ -113,7 +114,7 @@ export default function ProgramPage() {
                 )}
               </div>
             </div>
-          </div>
+          </Reveal>
         </div>
       </section>
 

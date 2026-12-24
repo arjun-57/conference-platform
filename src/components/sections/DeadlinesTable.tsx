@@ -1,11 +1,15 @@
 import { CalendarDays } from "lucide-react";
+import { Reveal } from "@/components/ui/Reveal";
 import { cn } from "@/lib/utils";
 import { deadlines } from "@/config";
 
 /** Important dates table, shared by the About and Call for Papers pages. */
 export function DeadlinesTable() {
   return (
-    <div className="self-start overflow-hidden rounded-2xl border border-brand/20 bg-white shadow-sm">
+    <Reveal
+      variant="fade-up"
+      className="self-start overflow-hidden rounded-2xl border border-brand/20 bg-white shadow-sm"
+    >
       {deadlines.map((deadline) => (
         <div
           key={deadline.title}
@@ -23,6 +27,6 @@ export function DeadlinesTable() {
           </p>
         </div>
       ))}
-    </div>
+    </Reveal>
   );
 }

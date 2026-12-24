@@ -1,3 +1,4 @@
+import { Reveal } from "@/components/ui/Reveal";
 import { cn } from "@/lib/utils";
 
 /** Eyebrow + title pair used to open most content sections. */
@@ -15,7 +16,8 @@ export function SectionHeading({
   className?: string;
 }) {
   return (
-    <div
+    <Reveal
+      variant="fade-up"
       className={cn(
         align === "center" && "mx-auto max-w-3xl text-center",
         className
@@ -34,6 +36,6 @@ export function SectionHeading({
           {description}
         </p>
       )}
-    </div>
+    </Reveal>
   );
 }

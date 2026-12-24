@@ -4,6 +4,7 @@ import { ArrowRight, Bus, MapPin, Navigation, Plane, Train } from "lucide-react"
 import type { LucideIcon } from "lucide-react";
 import { PageHero } from "@/components/layout/PageHero";
 import { SectionHeading } from "@/components/layout/SectionHeading";
+import { Reveal } from "@/components/ui/Reveal";
 import { conference, contact, venueDirections } from "@/config";
 
 export const metadata: Metadata = {
@@ -90,20 +91,22 @@ export default function VenuePage() {
         <div className="container space-y-8">
           <SectionHeading eyebrow="Directions" title="How to Reach" />
           <div className="grid gap-5 sm:grid-cols-2">
-            {venueDirections.map((route) => {
+            {venueDirections.map((route, i) => {
               const Icon = ROUTE_ICONS[route.title] ?? MapPin;
               return (
-                <div key={route.title} className="content-card p-7">
-                  <div className="flex size-12 items-center justify-center rounded-2xl bg-brand-dark text-white">
-                    <Icon className="size-6" />
+                <Reveal key={route.title} variant="fade-up" delay={(i % 2) * 80}>
+                  <div className="content-card h-full p-7">
+                    <div className="flex size-12 items-center justify-center rounded-2xl bg-brand-dark text-white">
+                      <Icon className="size-6" />
+                    </div>
+                    <h3 className="mt-5 font-black text-brand-dark">
+                      {route.title}
+                    </h3>
+                    <p className="mt-2 text-sm leading-7 text-muted-foreground">
+                      {route.body}
+                    </p>
                   </div>
-                  <h3 className="mt-5 font-black text-brand-dark">
-                    {route.title}
-                  </h3>
-                  <p className="mt-2 text-sm leading-7 text-muted-foreground">
-                    {route.body}
-                  </p>
-                </div>
+                </Reveal>
               );
             })}
           </div>

@@ -16,7 +16,7 @@ export default function OpengraphImage() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          background: "linear-gradient(135deg, #1c3640 0%, #335765 60%, #74a8a4 100%)",
+          background: "linear-gradient(135deg, #293E9B 0%, #1e3080 65%, #37A567 100%)",
           padding: "72px",
           color: "#ffffff",
           fontFamily: "sans-serif",
@@ -28,7 +28,7 @@ export default function OpengraphImage() {
               fontSize: 26,
               letterSpacing: "0.22em",
               textTransform: "uppercase",
-              color: "#b6d9e0",
+              color: "#ADD91E",
               fontWeight: 700,
             }}
           >
@@ -58,7 +58,7 @@ export default function OpengraphImage() {
             paddingTop: 28,
           }}
         >
-          <div style={{ fontSize: 32, fontWeight: 700, color: "#b6d9e0" }}>
+          <div style={{ fontSize: 32, fontWeight: 700, color: "#B1E5F3" }}>
             {conferenceWindow.display}
           </div>
           <div
